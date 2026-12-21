@@ -5949,6 +5949,19 @@
    "state": "applied",
    "winner": "home"
   },
+  "5d6d8171-255f-4545-acc7-c663bb6a3aa8": {
+   "awayMp": "8e944855-07c8-41bf-96b0-e836232e3f21",
+   "awayScore": 72,
+   "date": "2026-12-21",
+   "forfeit": false,
+   "gameId": "co26-m284",
+   "homeMp": "64e2299c-9afb-442d-a9b6-89c968861d16",
+   "homeScore": 75,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
   "5d736e18-0b51-488e-a579-cd8fb1745296": {
    "awayMp": "69bdcd27-a2bf-4ea9-8e98-bfa4c958010e",
    "awayScore": 41,

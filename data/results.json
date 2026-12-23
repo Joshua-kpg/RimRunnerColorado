@@ -3224,19 +3224,19 @@
    "winner": "home"
   },
   "312c3c76-70c1-4891-803f-04f02a9744f9": {
-   "awayMp": "f593737a-134a-4c94-8360-78b59e9915e4",
-   "awayScore": 68,
+   "awayMp": "0490a0f1-bdf3-4fc5-b76d-c3efe98096e1",
+   "awayScore": 57,
    "date": "2026-12-22",
    "forfeit": false,
    "gameId": "co26-x309",
    "gameType": "tournament",
-   "homeMp": "0490a0f1-bdf3-4fc5-b76d-c3efe98096e1",
-   "homeScore": 57,
+   "homeMp": "f593737a-134a-4c94-8360-78b59e9915e4",
+   "homeScore": 68,
    "neutral": false,
    "source": "scores-page",
    "state": "applied",
    "verified": true,
-   "winner": "away"
+   "winner": "home"
   },
   "317a9149-43f8-4ac3-a9ab-8ab9a0389ec4": {
    "awayMp": "22b60f74-5346-4814-9f84-2622220b3840",

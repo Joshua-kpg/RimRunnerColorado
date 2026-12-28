@@ -1,5 +1,5 @@
 {
-"version": "e40e04af",
+"version": "36ada1e5",
 "size": 96,
 "ids": [
 "adams-city",
@@ -10,6 +10,7 @@
 "alamosa",
 "antonito",
 "arapahoe",
+"arma-dei-academy",
 "arvada",
 "arvada-west",
 "ascent-classical-academy",
@@ -24,6 +25,7 @@
 "bayfield",
 "bear-creek",
 "belleview-christian",
+"bennett",
 "berthoud",
 "bethune",
 "boulder",
@@ -319,6 +321,7 @@
 "weldon-valley",
 "wellington",
 "west-grand",
+"wheat-ridge",
 "widefield",
 "wiley",
 "william-smith",
